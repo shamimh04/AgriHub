@@ -1,7 +1,16 @@
-<!DOCTYPE html><html><head>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AgriHub – Crop Details</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-</head><body><nav class="navbar navbar-expand-lg navbar-dark bg-success">
+ <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
   <div class="container">
     <a class="navbar-brand fw-bold" href="index.html">AgriHub</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
@@ -11,20 +20,194 @@
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="guides.html">Farming Guides</a></li>
-        <li class="nav-item"><a class="nav-link" href="crops.html">Crop Details</a></li>
+        <li class="nav-item"><a class="nav-link active" href="crops.html">Crop Details</a></li>
         <li class="nav-item"><a class="nav-link" href="pests.html">Pest Control</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
     </div>
   </div>
 </nav>
-<div class="container py-5">
-  <h2 class="mb-4">Crop Details</h2>
-  <div class="row g-4">
-    <div class="col-md-4"><div class="card h-100 shadow-sm">
-      <div class="card-body"><h4>Rice</h4><p>Soil: Clay<br>Season: Kharif<br>Value: High</p></div></div></div>
-    <div class="col-md-4"><div class="card h-100 shadow-sm">
-      <div class="card-body"><h4>Wheat</h4><p>Soil: Loamy<br>Season: Rabi<br>Value: Medium</p></div></div></div>
+
+<!-- Hero Section -->
+<section class="cropD py-5">
+  <div class="container text-center py-5">
+    <h1 class="fw-bold">Comprehensive Crop Information</h1>
+    <p class="lead mb-0">Varieties, cultivation methods, soil requirements, harvesting techniques & uses</p>
   </div>
-</div>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script></body></html>
+</section>
+
+<!-- Crop Categories -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://cdn.pixabay.com/photo/2017/08/25/05/30/in-rice-field-2679153_1280.jpg" class="card-img-top" alt="Rice">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Rice</h5>
+            <p class="card-text small">Rice is a staple crop requiring plenty of water and warm climate.</p>
+            <ul class="small">
+              <li>Soil: Clay or loamy</li>
+              <li>Water: High</li>
+              <li>Season: Kharif</li>
+            </ul>
+          </div>
+          <div class="card-footer bg-white">
+            <a href="#" class="btn btn-success btn-sm">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://cdn.pixabay.com/photo/2016/03/26/16/44/tomatoes-1280859_1280.jpg" class="card-img-top" alt="Wheat">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Tomato</h5>
+            <p class="card-text small">Wheat grows best in cool climates with moderate rainfall.</p>
+            <ul class="small">
+              <li>Soil: Well-drained loam</li>
+              <li>Water: Medium</li>
+              <li>Season: Rabi</li>
+            </ul>
+          </div>
+          <div class="card-footer bg-white">
+            <a href="#" class="btn btn-success btn-sm">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://cdn.pixabay.com/photo/2014/06/21/16/05/potato-373822_1280.jpg" class="card-img-top" alt="Maize">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Potato</h5>
+            <p class="card-text small">Maize is a versatile crop used for food, fodder and industry.</p>
+            <ul class="small">
+              <li>Soil: Sandy loam</li>
+              <li>Water: Medium</li>
+              <li>Season: Kharif</li>
+            </ul>
+          </div>
+          <div class="card-footer bg-white">
+            <a href="#" class="btn btn-success btn-sm">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://cdn.pixabay.com/photo/2023/10/06/19/51/corn-8299009_1280.jpg" class="card-img-top" alt="Maize">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Corn</h5>
+            <p class="card-text small">Maize is a versatile crop used for food, fodder and industry.</p>
+            <ul class="small">
+              <li>Soil: Sandy loam</li>
+              <li>Water: Medium</li>
+              <li>Season: Kharif</li>
+            </ul>
+          </div>
+          <div class="card-footer bg-white">
+            <a href="#" class="btn btn-success btn-sm">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://cdn.pixabay.com/photo/2018/10/03/21/57/cabbage-3722498_1280.jpg" class="card-img-top" alt="Maize">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Cabbage</h5>
+            <p class="card-text small">Maize is a versatile crop used for food, fodder and industry.</p>
+            <ul class="small">
+              <li>Soil: Sandy loam</li>
+              <li>Water: Medium</li>
+              <li>Season: Kharif</li>
+            </ul>
+          </div>
+          <div class="card-footer bg-white">
+            <a href="#" class="btn btn-success btn-sm">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://cdn.pixabay.com/photo/2016/07/11/00/18/carrots-1508847_1280.jpg" class="card-img-top" alt="Maize">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Carrot</h5>
+            <p class="card-text small">Maize is a versatile crop used for food, fodder and industry.</p>
+            <ul class="small">
+              <li>Soil: Sandy loam</li>
+              <li>Water: Medium</li>
+              <li>Season: Kharif</li>
+            </ul>
+          </div>
+          <div class="card-footer bg-white">
+            <a href="#" class="btn btn-success btn-sm">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Farming Tips -->
+<section class="bg-light py-5">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-4">General Crop Care Tips</h2>
+    <div class="row g-4">
+      <div class="col-md-4 text-center">
+        <div class="icon-circle mx-auto mb-3">1</div>
+        <h6 class="fw-bold">Soil Preparation</h6>
+        <p class="small">Test soil regularly and add organic matter for better yield.</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <div class="icon-circle mx-auto mb-3">2</div>
+        <h6 class="fw-bold">Irrigation</h6>
+        <p class="small">Avoid overwatering; follow crop-specific water schedules.</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <div class="icon-circle mx-auto mb-3">3</div>
+        <h6 class="fw-bold">Pest Management</h6>
+        <p class="small">Use integrated pest management to protect crops safely.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer Info -->
+<section class="footer-info bg-dark text-light py-5 border-top">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h5 class="fw-bold text-success">AgriHub</h5>
+        <p class="small mb-0">Practical guidance on sustainable farming, crop management and pest control.</p>
+      </div>
+      <div class="col-md-4">
+        <h6 class="fw-bold text-success">Quick Links</h6>
+        <ul class="list-unstyled small mb-0">
+          <li><a href="index.html" class="text-decoration-none text-light">Home</a></li>
+          <li><a href="guides.html" class="text-decoration-none text-light">Farming Guides</a></li>
+          <li><a href="crops.html" class="text-decoration-none text-light">Crop Details</a></li>
+          <li><a href="pests.html" class="text-decoration-none text-light">Pest Control</a></li>
+          <li><a href="contact.html" class="text-decoration-none text-light">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="fw-bold text-success">Contact & Newsletter</h6>
+        <p class="small mb-2">Email: agrihub@gmail.com</p>
+        <form class="d-flex">
+          <input type="email" class="form-control me-2" placeholder="Your email" required>
+          <button class="btn btn-success" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-secondary py-2">
+  <div class="container text-center">
+    <p class="mb-1">&copy; 2025 Agricultural Information Hub</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
